@@ -1,1 +1,17 @@
-
+<svg width="512" height="512" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c3bg" x1="8" y1="8" x2="132" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="c3glass" x1="28" y1="28" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="140" height="140" rx="32" fill="url(#c3bg)"/>
+  <rect x="26" y="26" width="88" height="88" rx="24" fill="url(#c3glass)" transform="rotate(-7 70 70)"/>
+  <path d="M46 36C46 31.6 49.6 28 54 28H98C101.3 28 103.5 31.4 102 34.3L95.5 47H65V60H89C92.3 60 94.5 63.4 93 66.3L87.5 77H65V106C65 109.3 62.3 112 59 112H52C48.7 112 46 109.3 46 106V36Z" fill="#FFFFFF"/>
+  <circle cx="96" cy="100" r="9.5" fill="#34D399"/>
+</svg>
