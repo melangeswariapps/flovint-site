@@ -47,20 +47,20 @@
       border-radius: 999px;
     }
     .hero {
-      margin-top: 34px;
+      margin-top: 32px;
       background: linear-gradient(135deg, rgba(79, 70, 229, 0.24), rgba(236, 72, 153, 0.16));
       border: 1px solid rgba(167, 139, 250, 0.3);
       border-radius: 24px;
-      padding: 40px 28px;
+      padding: 38px 28px;
       text-align: center;
     }
     .hero-icon {
       display: inline-block;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       filter: drop-shadow(0 12px 24px rgba(124, 58, 237, 0.35));
     }
     .hero h1 {
-      font-size: 32px;
+      font-size: 31px;
       font-weight: 700;
       letter-spacing: -0.4px;
       color: #FFFFFF;
@@ -69,7 +69,7 @@
     .hero p {
       max-width: 600px;
       margin: 0 auto 22px;
-      font-size: 15.5px;
+      font-size: 15px;
       color: #CBD5E1;
     }
     .cta-row {
@@ -96,7 +96,7 @@
       color: #F8FAFC;
     }
     .section-label {
-      margin: 38px 0 14px;
+      margin: 36px 0 14px;
       font-size: 13px;
       font-weight: 700;
       text-transform: uppercase;
@@ -124,31 +124,96 @@
       font-size: 13.5px;
       color: #94A3B8;
     }
-    .footer-card {
+
+    /* Design 3: Brand Logo Crest + Topic Tags + Email Box */
+    .support-card {
       margin-top: 32px;
-      background: #131C31;
-      border: 1px solid rgba(148, 163, 184, 0.16);
-      border-radius: 18px;
-      padding: 22px 24px;
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.16), rgba(15, 23, 42, 0.96));
+      border: 1.5px solid rgba(192, 132, 252, 0.4);
+      border-radius: 22px;
+      padding: 24px 26px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 22px;
     }
-    .footer-card h3 {
-      font-size: 16px;
+    .support-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .support-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #4F46E5, #EC4899);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+    }
+    .dev-name {
+      font-size: 19px;
+      font-weight: 700;
       color: #FFFFFF;
-      margin-bottom: 3px;
     }
-    .footer-card p {
-      font-size: 13px;
+    .dev-sub {
+      font-size: 13.5px;
+      color: #DDD6FE;
+      margin-top: 2px;
+      font-weight: 600;
+    }
+    .topic-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 10px;
+    }
+    .topic-chip {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #E2E8F0;
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .support-right {
+      background: #0F172A;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 16px;
+      padding: 15px 18px;
+      min-width: 260px;
+      flex: 0 1 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mail-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
       color: #94A3B8;
+      font-weight: 700;
     }
-    .footer-card a {
+    .mail-addr {
+      font-size: 15.5px;
+      font-weight: 700;
       color: #6EE7B7;
       text-decoration: none;
-      font-weight: 600;
+    }
+    .mail-cta {
+      display: block;
+      background: #4F46E5;
+      color: #FFFFFF;
+      text-align: center;
+      text-decoration: none;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
     }
     .copy {
       text-align: center;
@@ -192,7 +257,7 @@
       <h1>Fast, Privacy-First Mobile Apps</h1>
       <p>Flovint Apps builds lightweight, 100% on-device Android utilities, smart calculators, cultural tools, and brain-teasing puzzle games — designed with zero unnecessary permissions.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="mailto:melangeswari.apps@gmail.com">Contact App Support</a>
+        <a class="btn btn-primary" href="#support">Contact App Support</a>
         <a class="btn btn-ghost" href="#categories">Explore Focus Areas</a>
       </div>
     </section>
@@ -217,17 +282,33 @@
       </div>
     </div>
 
-    <div class="footer-card">
-      <div>
-        <h3>App Support &amp; Inquiries</h3>
-        <p>Have feedback, feature requests, or policy questions for any Flovint Apps release?</p>
+    <section id="support" class="support-card">
+      <div class="support-left">
+        <div class="support-avatar">
+          <svg width="42" height="42" viewBox="0 0 140 140" fill="none">
+            <rect x="26" y="26" width="88" height="88" rx="24" fill="#FFFFFF" fill-opacity="0.18" transform="rotate(-7 70 70)"/>
+            <path d="M46 36C46 31.6 49.6 28 54 28H98C101.3 28 103.5 31.4 102 34.3L95.5 47H65V60H89C92.3 60 94.5 63.4 93 66.3L87.5 77H65V106C65 109.3 62.3 112 59 112H52C48.7 112 46 109.3 46 106V36Z" fill="#FFFFFF"/>
+            <circle cx="96" cy="100" r="9.5" fill="#34D399"/>
+          </svg>
+        </div>
+        <div>
+          <div class="dev-name">Sountheran Rajan M &mdash; Developer</div>
+          <div class="dev-sub">Flovint Apps &middot; Privacy-First Android Studio</div>
+          <div class="topic-chips">
+            <span class="topic-chip">App Support</span>
+            <span class="topic-chip">Bug Reports</span>
+            <span class="topic-chip">Privacy &amp; Policy</span>
+          </div>
+        </div>
       </div>
-      <div>
-        <a href="mailto:melangeswari.apps@gmail.com">melangeswari.apps@gmail.com</a>
+      <div class="support-right">
+        <div class="mail-label">Official Support Email</div>
+        <a class="mail-addr" href="mailto:contact@flovint.com">&#9993; contact@flovint.com</a>
+        <a class="mail-cta" href="mailto:contact@flovint.com">Email Support Team</a>
       </div>
-    </div>
+    </section>
 
-    <div class="copy">&copy; 2026 Flovint Apps &middot; flovint.com</div>
+    <div class="copy">&copy; 2026 Flovint Apps &middot; Developed by Sountheran Rajan M &middot; flovint.com</div>
   </div>
 </body>
 </html>
