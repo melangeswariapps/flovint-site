@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flovint Apps — Smart Offline Utilities, Calculators &amp; Puzzle Games</title>
+  <link rel="icon" type="image/svg+xml" href="./flovint-logo.svg" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0B1120;
+      color: #F8FAFC;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+    .brand-name {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.2px;
+    }
+    .status-pill {
+      background: rgba(52, 211, 153, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #6EE7B7;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .hero {
+      margin-top: 34px;
+      background: linear-gradient(135deg, rgba(79, 70, 229, 0.24), rgba(236, 72, 153, 0.16));
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      border-radius: 24px;
+      padding: 40px 28px;
+      text-align: center;
+    }
+    .hero-icon {
+      display: inline-block;
+      margin-bottom: 16px;
+      filter: drop-shadow(0 12px 24px rgba(124, 58, 237, 0.35));
+    }
+    .hero h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 22px;
+      font-size: 15.5px;
+      color: #CBD5E1;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #4F46E5, #EC4899);
+      color: #FFFFFF;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #F8FAFC;
+    }
+    .section-label {
+      margin: 38px 0 14px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: #A78BFA;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: #131C31;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .card p {
+      font-size: 13.5px;
+      color: #94A3B8;
+    }
+    .footer-card {
+      margin-top: 32px;
+      background: #131C31;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 18px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .footer-card h3 {
+      font-size: 16px;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+    .footer-card p {
+      font-size: 13px;
+      color: #94A3B8;
+    }
+    .footer-card a {
+      color: #6EE7B7;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .copy {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 12.5px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="/">
+        <svg width="36" height="36" viewBox="0 0 140 140" fill="none">
+          <defs>
+            <linearGradient id="fbg" x1="8" y1="8" x2="132" y2="132" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4F46E5"/>
+              <stop offset="55%" stop-color="#7C3AED"/>
+              <stop offset="100%" stop-color="#EC4899"/>
+            </linearGradient>
+          </defs>
+          <rect width="140" height="140" rx="32" fill="url(#fbg)"/>
+          <rect x="26" y="26" width="88" height="88" rx="24" fill="#FFFFFF" fill-opacity="0.16" transform="rotate(-7 70 70)"/>
+          <path d="M46 36C46 31.6 49.6 28 54 28H98C101.3 28 103.5 31.4 102 34.3L95.5 47H65V60H89C92.3 60 94.5 63.4 93 66.3L87.5 77H65V106C65 109.3 62.3 112 59 112H52C48.7 112 46 109.3 46 106V36Z" fill="#FFFFFF"/>
+          <circle cx="96" cy="100" r="9.5" fill="#34D399"/>
+        </svg>
+        <span class="brand-name">Flovint Apps</span>
+      </a>
+      <div class="status-pill">Privacy-First Mobile Studio</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-icon">
+        <svg width="84" height="84" viewBox="0 0 140 140" fill="none">
+          <rect width="140" height="140" rx="32" fill="url(#fbg)"/>
+          <rect x="26" y="26" width="88" height="88" rx="24" fill="#FFFFFF" fill-opacity="0.16" transform="rotate(-7 70 70)"/>
+          <path d="M46 36C46 31.6 49.6 28 54 28H98C101.3 28 103.5 31.4 102 34.3L95.5 47H65V60H89C92.3 60 94.5 63.4 93 66.3L87.5 77H65V106C65 109.3 62.3 112 59 112H52C48.7 112 46 109.3 46 106V36Z" fill="#FFFFFF"/>
+          <circle cx="96" cy="100" r="9.5" fill="#34D399"/>
+        </svg>
+      </div>
+      <h1>Fast, Privacy-First Mobile Apps</h1>
+      <p>Flovint Apps builds lightweight, 100% on-device Android utilities, smart calculators, cultural tools, and brain-teasing puzzle games — designed with zero unnecessary permissions.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:melangeswari.apps@gmail.com">Contact App Support</a>
+        <a class="btn btn-ghost" href="#categories">Explore Focus Areas</a>
+      </div>
+    </section>
+
+    <div id="categories" class="section-label">What We Build</div>
+    <div class="grid">
+      <div class="card">
+        <h2>Document &amp; PDF Tools</h2>
+        <p>On-device KB photo resizing, 4-edge document scanning, ID card framing, PDF compression, merge &amp; split utilities.</p>
+      </div>
+      <div class="card">
+        <h2>Finance &amp; Smart Calculators</h2>
+        <p>Clear offline EMI, gold loan, interest, billing, and practical everyday financial calculators.</p>
+      </div>
+      <div class="card">
+        <h2>Cultural &amp; Utility Tools</h2>
+        <p>Offline regional calendars, GPS land area measurement, and daily productivity helpers.</p>
+      </div>
+      <div class="card">
+        <h2>Logic &amp; Puzzle Games</h2>
+        <p>Handcrafted shaped-board logic challenges and fast offline brain games built for smooth play.</p>
+      </div>
+    </div>
+
+    <div class="footer-card">
+      <div>
+        <h3>App Support &amp; Inquiries</h3>
+        <p>Have feedback, feature requests, or policy questions for any Flovint Apps release?</p>
+      </div>
+      <div>
+        <a href="mailto:melangeswari.apps@gmail.com">melangeswari.apps@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="copy">&copy; 2026 Flovint Apps &middot; flovint.com</div>
+  </div>
+</body>
+</html>
