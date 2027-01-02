@@ -1,0 +1,4 @@
+# Flovint Apps — app-ads.txt template
+# Before enabling Google AdMob on any Production release (v1.1+), replace the placeholder
+# below with your real AdMob Publisher ID from AdMob Console -> Account -> Account information:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
